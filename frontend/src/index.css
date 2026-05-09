@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-100 text-gray-800 dark:bg-gray-900 dark:text-white;
+}
+
+.ql-toolbar {
+  @apply dark:bg-gray-800 dark:border-gray-600;
+}
+
+.ql-container {
+  @apply dark:bg-gray-900 dark:text-white dark:border-gray-600;
+}
+
+.ql-editor {
+  @apply dark:text-white;
+}
+
+.dark .ql-snow .ql-stroke {
+  stroke: white;
+}
+
+.dark .ql-snow .ql-fill {
+  fill: white;
+}
+
+.dark .ql-snow .ql-picker {
+  color: white;
+}
